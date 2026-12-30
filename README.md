@@ -3,7 +3,6 @@
 </a>
 
 <br>
-<br>
 I’m currently building at [Huper](https://huperlabs.ai).
 
 Previously, I designed and shipped products at fast-moving startups and Fortune 500 companies.
