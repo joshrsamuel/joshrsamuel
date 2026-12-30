@@ -37,4 +37,4 @@ I care deeply about combining design thinking with engineering excellence to cra
 
 <br>
 
-[**joshuasamuel.dev**](https://www.joshuasamuel.dev) · [LinkedIn](https://www.linkedin.com/in/joshrsamuel) · [Huper](https://huperlabs.ai)
+[**joshuasamuel.dev**](https://www.joshuasamuel.dev)
